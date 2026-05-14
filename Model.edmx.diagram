@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="217f1b2140714ab5896e99fdd13bcf99" Name="Diagram1">
+        <EntityTypeShape EntityType="Emelyanenko_ShoesShopModel.OrderStatus" Width="1.5" PointX="3" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Emelyanenko_ShoesShopModel.PickupPoint" Width="1.5" PointX="3" PointY="7.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Emelyanenko_ShoesShopModel.Product" Width="1.5" PointX="5.25" PointY="11.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Emelyanenko_ShoesShopModel.ProductCategory" Width="1.5" PointX="3" PointY="10.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Emelyanenko_ShoesShopModel.ProductManufacturer" Width="1.5" PointX="3" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Emelyanenko_ShoesShopModel.ProductSupplier" Width="1.5" PointX="3" PointY="15.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Emelyanenko_ShoesShopModel.ShopOrder" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="Emelyanenko_ShoesShopModel.ShopOrderDetail" Width="1.5" PointX="7.5" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Emelyanenko_ShoesShopModel.ShopUser" Width="1.5" PointX="3" PointY="1.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Emelyanenko_ShoesShopModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Emelyanenko_ShoesShopModel.UserRole" Width="1.5" PointX="0.75" PointY="1.75" IsExpanded="true" />
+        <AssociationConnector Association="Emelyanenko_ShoesShopModel.FK__ShopOrder__Order__4CA06362" ManuallyRouted="false" />
+        <AssociationConnector Association="Emelyanenko_ShoesShopModel.FK__ShopOrder__Picku__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="Emelyanenko_ShoesShopModel.FK__Product__Product__48CFD27E" ManuallyRouted="false" />
+        <AssociationConnector Association="Emelyanenko_ShoesShopModel.FK__Product__Product__49C3F6B7" ManuallyRouted="false" />
+        <AssociationConnector Association="Emelyanenko_ShoesShopModel.FK__Product__Product__4AB81AF0" ManuallyRouted="false" />
+        <AssociationConnector Association="Emelyanenko_ShoesShopModel.FK__ShopOrder__Produ__4E88ABD4" ManuallyRouted="false" />
+        <AssociationConnector Association="Emelyanenko_ShoesShopModel.FK__ShopOrder__Clien__4BAC3F29" ManuallyRouted="false" />
+        <AssociationConnector Association="Emelyanenko_ShoesShopModel.FK__ShopOrder__ShopO__4F7CD00D" ManuallyRouted="false" />
+        <AssociationConnector Association="Emelyanenko_ShoesShopModel.FK__ShopUser__UserRo__5070F446" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
